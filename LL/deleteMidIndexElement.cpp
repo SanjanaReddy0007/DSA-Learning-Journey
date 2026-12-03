@@ -14,15 +14,16 @@ Node* deleteMiddleElement(Node* head) {
 
     int midd= (length / 2) - 1;
     temp = head;
+    int count = 0;
 
     while(temp != nullptr) {
-        if(midd == 0) {
+        if(count == midd) {
             Node* mid_node = temp->next;
             temp->next = temp->next->next;
             delete mid_node;
             break;
         }
-        midd--;
+        count++;
         temp = temp->next;
     }
 
