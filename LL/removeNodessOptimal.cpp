@@ -7,8 +7,8 @@ Node* reverseLL(Node* head) {
     while(cur != nullptr) {
         next = cur->next;
         cur->next = prev;
-        prev = next;
-        next = cur;
+        prev = cur;
+        cur = next;
     }
 
     return prev;
