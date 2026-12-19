@@ -8,5 +8,6 @@
         bool left = isSameTree(root1->left , root2->left);
         bool right = isSameTree(root1->right , root2->right);
         return left && right;
+        
     }
 
