@@ -2,6 +2,7 @@
 string removeOutermostParenthesis(string s) {
    int n = s.size();
    int count = 0;
+   string ans;
 
    for(char ch : s) {
       if(ch == '(') {
