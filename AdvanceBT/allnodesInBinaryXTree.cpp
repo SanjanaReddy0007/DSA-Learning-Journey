@@ -7,7 +7,7 @@ void mapParent(Node* node, Node* prent, unordered_map<Node,Node>&parentMap) {
 }
  
 vector<int>distanceFromX(Node* root, Node* target, int x) {
-    unordered_map<Noe*,Node*>parentMap;
+    unordered_map<Node*,Node*>parentMap;
     mapParent(root,nullptr,parentMap);
 
     queue<PAir<Node*,int>>q;
