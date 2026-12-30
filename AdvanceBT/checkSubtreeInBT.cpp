@@ -1,5 +1,5 @@
 
-bool isSubtree(Node* r, Node* t) {
+bool isSame(Node* r, Node* t) {
     if(!r && !t) return true;
     if(r->data != t->data) return false;
 
