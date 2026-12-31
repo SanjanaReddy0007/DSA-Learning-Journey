@@ -8,7 +8,7 @@ void dfs(Node* root, Node* parent) {
         dfs(root->left, root);
         dfs(root->right, root);
 
-        if((!covered.count(root) && parent == nullptr) || !covered.count(parent) || !covered.count(root)) {
+        if((!covered.count(root) && parent == nullptr) || !covered.count(root->left) || !covered.count(root->right)) {
             ans++;
             covered.insert(root);
             covered.insert(parent);
@@ -26,4 +26,9 @@ int sprinklesWater(Node* root) {
     dfs(root,nullptr);
     return ans;
 }
+
+
+//TC :- O(N)
+//SC :- O(H)
+
 
