@@ -1,7 +1,7 @@
 
 int minCostToJoinROds(vector<int>&rods) {
     int n = rods.size();
-    priority_queue<long long>, vector<long long>, greater<long long>>pq;
+    priority_queue<long long, vector<long long>, greater<long long>>pq;
     int total = 0;
 
     for(int i = 0; i < n; i++) {
